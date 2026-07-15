@@ -1,0 +1,20 @@
+# Virtual environment
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Output data files - these often contain client-specific or large data,
+# not meant to be tracked in version control
+*.xlsx
+*.csv
+
+# OS junk files
+.DS_Store
+Thumbs.db
+
+# Never commit secrets - even though we use env variables (good practice),
+# this protects you if you ever accidentally create a .env file
+.env
