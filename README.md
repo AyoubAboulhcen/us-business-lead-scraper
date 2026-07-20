@@ -1,72 +1,46 @@
-# 🏢 US Business Lead Scraper
+# 🏢 Roofing Company Lead Extractor
 
-<p align="center">
-  <strong>Generate clean business leads using Google's official Places API.</strong>
-</p>
-
-<p align="center">
-
-![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
-![Google Places API](https://img.shields.io/badge/API-Google%20Places-success)
-![Pandas](https://img.shields.io/badge/Pandas-Data%20Processing-blue)
-![OpenPyXL](https://img.shields.io/badge/OpenPyXL-Excel-green)
-![License](https://img.shields.io/badge/License-MIT-brightgreen)
-
-</p>
+A Python script that collects roofing company information across Alabama using the official Google Places API and exports the results to Excel.
 
 ---
 
-## 📖 Overview
+## Overview
 
-Finding business leads manually is time-consuming and inefficient.
+This project was built as a real lead-generation automation task.
 
-This project automates the process by collecting business information directly from the **Google Places API (New)** and exporting clean, structured Excel files ready for sales outreach, CRM systems, or market research.
+Instead of manually searching dozens of cities on Google Maps, the script queries the Google Places API, retrieves business information, removes duplicate listings, and exports everything into a clean Excel spreadsheet.
 
-Unlike traditional web scrapers, this project uses Google's official Places API, making it reliable, scalable, and compliant with Google's Terms of Service.
-
----
-
-# ✨ Features
-
-| Feature | Description |
-|---------|-------------|
-| 🔍 Business Search | Search any business category |
-| 🌎 Multi-City Support | Search businesses across multiple cities |
-| 📄 Automatic Pagination | Retrieve complete search results |
-| ♻ Duplicate Removal | Remove duplicate businesses automatically |
-| 🔗 URL Cleaning | Remove unnecessary tracking parameters |
-| 📊 Excel Export | Export clean XLSX files |
-| 🔄 Retry Logic | Handle temporary network failures |
+The project demonstrates practical experience working with REST APIs, data processing, and Excel automation.
 
 ---
 
-# 💼 Business Value
+# Features
 
-This tool helps users:
-
-- Save hours of manual research
-- Generate clean business lead lists
-- Prepare outreach campaigns
-- Build CRM-ready datasets
-- Research local markets
-- Collect verified business information
+- Search roofing companies across multiple Alabama cities
+- Retrieve business names and addresses
+- Collect phone numbers
+- Collect websites
+- Retrieve ratings and review counts
+- Handle paginated API responses automatically
+- Remove duplicate businesses
+- Export results to Excel
 
 ---
 
-# 📦 Exported Data
-
-Each business record may include:
+# Exported Data
 
 - Business Name
 - Address
-- Phone Number
+- International Phone
+- National Phone
 - Website
-- Google Rating
+- Rating
 - Review Count
+- Google Place ID
 
 ---
 
-# 🛠 Tech Stack
+# Technologies
 
 - Python
 - Google Places API (New)
@@ -76,113 +50,27 @@ Each business record may include:
 
 ---
 
-# 📁 Project Structure
+# Project Purpose
 
-```text
-us-business-lead-scraper/
+This project was created to automate business lead collection for outreach campaigns.
 
-├── Alabama.py
-├── California.py
-├── debug.py
-├── README.md
-└── .gitignore
-```
+It replaces repetitive manual searches with a fast and reliable workflow that produces clean Excel spreadsheets ready for review or further processing.
 
 ---
 
-# 🚀 Quick Start
+# Future Improvements
 
-Clone the repository
+Possible future enhancements include:
 
-```bash
-git clone https://github.com/AyoubAboulhcen/us-business-lead-scraper.git
-```
-
-Install dependencies
-
-```bash
-pip install requests pandas openpyxl
-```
-
-Set your Google Places API key
-
-```text
-GOOGLE_PLACES_API_KEY=your_api_key
-```
-
-Run the scraper
-
-```bash
-python Alabama.py
-```
-
----
-
-# 🔄 Workflow
-
-```text
-Business Category
-        │
-        ▼
-Google Places API
-        │
-        ▼
-Automatic Pagination
-        │
-        ▼
-Data Cleaning
-        │
-        ▼
-Duplicate Removal
-        │
-        ▼
-Excel Export
-```
-
----
-
-# 💡 Technical Highlights
-
-This project demonstrates experience with:
-
-- REST API integration
-- JSON data processing
-- Pagination handling
-- Data cleaning
-- Excel report generation
-- Error handling
-- Retry mechanisms
-- Modular Python development
-
----
-
-# 🔮 Future Improvements
-
-- CSV export
-- Multi-state execution
+- Support for different business categories
+- Configurable city lists
 - Command-line arguments
-- Configuration file support
+- CSV export
 - Logging
-- Parallel requests
+- Configuration files
 
 ---
 
-# 📄 License
+# License
 
-This project is licensed under the MIT License.
-
----
-
-# 👨‍💻 Author
-
-**Ayoub Aboulhcen**
-
-Python Developer specializing in:
-
-- Python Automation
-- Data Processing
-- Excel Automation
-- Business Automation
-- API Integration
-
-GitHub: https://github.com/AyoubAboulhcen
+MIT License
